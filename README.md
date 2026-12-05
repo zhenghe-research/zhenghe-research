@@ -6,8 +6,6 @@ Biomedical researcher grounded in **cellular and molecular experimentation**, fo
 - **Medical AI & LLM Workflows**: large language model applications in biomedicine, automated scientific evidence verification, and reliable agentic research pipelines
 - **Reproducible Research & Developer Tooling**: deterministic analysis workflows, scientific publishing automation, and execution safety guardrails
 
-ORCID: [0000-0002-0374-0368](https://orcid.org/0000-0002-0374-0368)
-
 ## Public repositories
 
 | Repository | Description |
